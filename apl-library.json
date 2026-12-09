@@ -1,20 +1,20 @@
 {
-  "name": "adafruit_circuitpython_busdevice",
-  "package": "adafruit-circuitpython-busdevice",
-  "version": "1.0.0",
-  "title": "مكتبة adafruit_circuitpython_busdevice — مكتبة adafruit_bus_device للغة APL للغة APL",
-  "description": "مكتبة adafruit_bus_device للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_bus_device.",
-  "entry": "adafruit_circuitpython_busdevice_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adafruit-circuitpython-busdevice"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adafruit_circuitpython_busdevice"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_busdevice"
+ "name": "adafruit_circuitpython_busdevice",
+ "package": "adafruit-circuitpython-busdevice",
+ "version": "1.0.0",
+ "title": "مكتبة adafruit_circuitpython_busdevice للغة APL",
+ "description": "مكتبة adafruit_bus_device للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_bus_device.",
+ "entry": "adafruit_circuitpython_busdevice_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adafruit-circuitpython-busdevice"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adafruit_circuitpython_busdevice"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_busdevice"
 }
